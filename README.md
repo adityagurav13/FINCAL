@@ -7,4 +7,3 @@ Our collaborative project.
 - Aditya Gurav
 - Tushar Yadav
 - Kadambari Sangar
-segazd
